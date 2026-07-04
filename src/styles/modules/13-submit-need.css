@@ -1,0 +1,48 @@
+/* Soumettre un besoin — même shell que idée, accent violet */
+
+.submit-need-page {
+  --submit-accent: #7c3aed;
+  --submit-accent-soft: #f5f3ff;
+}
+
+.submit-need-topbar-badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #5b21b6;
+  background: #ede9fe;
+}
+
+.submit-need-score strong {
+  color: #5b21b6;
+}
+
+.submit-need-insights .submit-idea-insights-progress-fill {
+  background: linear-gradient(90deg, #5b21b6 0%, #7c3aed 100%);
+}
+
+.submit-need-btn--publish {
+  border: none;
+  background: #7c3aed;
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.35);
+}
+
+.submit-need-btn--publish:not(:disabled):hover {
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.45);
+}
+
+.submit-need-step-next.is-primary:not(:disabled) {
+  border-color: #7c3aed;
+  background: #7c3aed;
+}
+
+.submit-need-page .submit-idea-form-tabs button.is-active {
+  border-color: #ddd6fe;
+  box-shadow: 0 0 0 1px #c4b5fd;
+}
+
+.submit-need-insights-detail {
+  border-left-color: #7c3aed;
+}

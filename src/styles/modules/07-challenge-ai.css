@@ -1,0 +1,479 @@
+/* Startup Challenge Engine */
+.challenge-engine {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: #fff;
+}
+
+.challenge-engine.is-compact {
+  margin-top: 16px;
+  padding: 16px;
+}
+
+.challenge-hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.challenge-hero h3 {
+  margin: 4px 0 8px;
+  font-size: 22px;
+}
+
+.challenge-hero p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.viability-ring {
+  display: grid;
+  justify-items: center;
+  min-width: 100px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--brand-soft), #fff);
+  text-align: center;
+}
+
+.viability-ring strong {
+  font-size: 36px;
+  line-height: 1;
+  color: var(--brand);
+}
+
+.viability-ring span {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.viability-ring small {
+  margin-top: 4px;
+  color: var(--accent-warm);
+  font-weight: 700;
+}
+
+.viability-pill {
+  color: var(--brand) !important;
+  background: var(--brand-soft) !important;
+  font-weight: 700 !important;
+}
+
+.challenge-section {
+  margin-bottom: 28px;
+}
+
+.challenge-section h4 {
+  margin: 0 0 14px;
+  font-size: 15px;
+  color: var(--heading);
+}
+
+.intake-flow {
+  display: grid;
+  gap: 8px;
+}
+
+.intake-step {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+}
+
+.intake-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.intake-step p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.intake-arrow {
+  display: block;
+  text-align: center;
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.challenge-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.challenge-cols ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #475467;
+}
+
+.risk-list li {
+  color: var(--danger);
+}
+
+.score-bars {
+  display: grid;
+  gap: 10px;
+}
+
+.score-bar-row {
+  display: grid;
+  grid-template-columns: 140px 1fr 40px;
+  gap: 10px;
+  align-items: center;
+  font-size: 13px;
+}
+
+.score-bar-track {
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--soft-2);
+  overflow: hidden;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--brand), #5ac8fa);
+}
+
+.score-global {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.competitor-tree {
+  display: grid;
+  gap: 12px;
+}
+
+.competitor-you {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--brand);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+}
+
+.competitor-branches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+  padding-left: 20px;
+  border-left: 2px solid var(--line);
+}
+
+.competitor-node {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: #fff;
+}
+
+.competitor-node.you-win {
+  border-color: var(--success);
+  background: #f0fdf4;
+}
+
+.competitor-node strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.competitor-node small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.wedge-tag {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--success);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.tam-funnel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  max-width: 280px;
+}
+
+.tam-level {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+  font-size: 14px;
+}
+
+.tam-level.som {
+  background: var(--brand-soft);
+  font-weight: 700;
+}
+
+.tam-level strong {
+  color: var(--brand);
+}
+
+.tam-arrow {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.tam-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.roadmap-motto {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-warm);
+}
+
+.roadmap-steps {
+  display: grid;
+  gap: 8px;
+}
+
+.roadmap-step {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.roadmap-step.status-active {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.roadmap-phase {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.roadmap-step strong {
+  display: block;
+  margin: 4px 0 2px;
+}
+
+.roadmap-step small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.canvas-cell {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+}
+
+.canvas-cell.span-2 {
+  grid-column: span 2;
+}
+
+.canvas-cell span {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.canvas-cell p,
+.canvas-cell ul {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.agents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.agent-card {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: #fff;
+}
+
+.agent-card header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.agent-card header em {
+  margin-left: auto;
+  font-style: normal;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.agent-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #475467;
+}
+
+.challenge-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.challenge-footer-col p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.experiment-row {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+}
+
+.experiment-row strong {
+  display: block;
+  font-size: 13px;
+}
+
+.experiment-row small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.ai-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--soft);
+}
+
+.ai-tabs button {
+  border: 0;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.ai-tabs button.is-active {
+  background: #fff;
+  color: var(--heading);
+  box-shadow: var(--shadow-soft);
+}
+
+.ai-challenge-panel {
+  overflow: auto;
+  padding: 0 16px 20px;
+  max-height: calc(100vh - 180px);
+}
+
+.ai-main {
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+body[data-view="home"] .app-frame {
+  --home-gap: 24px;
+  --home-sidebar-width: 252px;
+  --home-rail-width: 252px;
+  --home-sticky-top: 48px;
+  grid-template-columns: minmax(0, 1fr) var(--home-rail-width);
+  gap: var(--home-gap);
+  width: min(1320px, calc(100vw - 48px));
+  align-items: start;
+}
+
+body[data-view="home"] .right-rail {
+  position: sticky;
+  top: var(--home-sticky-top);
+  align-self: start;
+  max-height: calc(100dvh - var(--home-sticky-top) - 12px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.14) transparent;
+  padding-right: 2px;
+}
+
+body[data-view="home"] .right-rail::-webkit-scrollbar {
+  width: 6px;
+}
+
+body[data-view="home"] .right-rail::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.14);
+}
+
+body[data-view="home"] .ph-list-block.inner {
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+body[data-view="home"] .ph-list-block.inner .ph-list {
+  gap: 14px;
+}
+

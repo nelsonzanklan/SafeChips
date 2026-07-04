@@ -1,0 +1,247 @@
+.cofounder-filters label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.cofounder-filters select,
+.cofounder-filters input {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.cofounder-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: #fff;
+  margin-bottom: 12px;
+}
+
+.cofounder-card h3 {
+  margin: 0 0 4px;
+}
+
+.cofounder-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.cofounder-tags span {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--soft);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.leaderboard-list {
+  display: grid;
+  gap: 10px;
+}
+
+.leaderboard-row {
+  display: grid;
+  grid-template-columns: 36px 48px minmax(0, 1fr) auto auto;
+  gap: 14px;
+  align-items: center;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: #fff;
+}
+
+.leaderboard-row.is-top {
+  border-color: rgba(232, 116, 58, 0.25);
+  background: linear-gradient(90deg, rgba(255, 237, 213, 0.35), #fff 40%);
+}
+
+.leaderboard-rank {
+  font-size: 18px;
+  font-weight: 750;
+  color: var(--muted);
+  text-align: center;
+}
+
+.leaderboard-row.is-top .leaderboard-rank {
+  color: var(--ph-orange);
+}
+
+.leaderboard-main {
+  min-width: 0;
+}
+
+.leaderboard-main strong {
+  display: block;
+  font-size: 15px;
+}
+
+.leaderboard-main small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.leaderboard-main p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.leaderboard-stats {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.leaderboard-stats span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.leaderboard-stats strong {
+  color: var(--ph-orange);
+  font-size: 13px;
+}
+
+.leaderboard-actions {
+  display: grid;
+  gap: 6px;
+}
+
+.avatar.lg {
+  width: 48px;
+  height: 48px;
+  font-size: 14px;
+}
+
+/* Idea wizard */
+.idea-wizard {
+  width: min(720px, 100%);
+  border-radius: var(--radius-lg);
+}
+
+.wizard-steps {
+  display: flex;
+  gap: 6px;
+  padding: 16px 20px 0;
+}
+
+.wizard-step {
+  flex: 1;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--soft-2);
+}
+
+.wizard-step.is-done,
+.wizard-step.is-active {
+  background: var(--brand);
+}
+
+.wizard-step-label {
+  padding: 8px 20px 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* AI Lab modes */
+.ai-mode-grid {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.ai-mode-btn {
+  display: grid;
+  gap: 2px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  color: #d1d5db;
+  background: transparent;
+  text-align: left;
+}
+
+.ai-mode-btn:hover,
+.ai-mode-btn.is-active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.ai-mode-btn small {
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.ai-analysis-card {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--soft);
+}
+
+.ai-analysis-card h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+/* Global rounded refresh */
+.modal,
+.ph-row,
+.discussion-post,
+.person-card,
+.welcome-banner,
+.detail-card,
+.tour-card,
+.profile-menu {
+  border-radius: var(--radius-md) !important;
+}
+
+.ai-chat-shell {
+  border-radius: var(--radius-lg) !important;
+}
+
+.primary-button,
+.secondary-button,
+.mini-button {
+  border-radius: var(--radius-pill);
+}
+
+.ph-row,
+.count-button {
+  border-radius: var(--radius-md);
+}
+
+body[data-view="cofounder"] .app-frame,
+body[data-view="trending"] .app-frame,
+body[data-view="forum-leaderboard"] .app-frame,
+body[data-view="discussions"] .app-frame {
+  grid-template-columns: 1fr;
+  width: min(1128px, calc(100vw - 32px));
+}
+
+body[data-view="cofounder"] .right-rail,
+body[data-view="trending"] .right-rail,
+body[data-view="forum-leaderboard"] .right-rail,
+body[data-view="discussions"] .right-rail {
+  display: none;
+}
+

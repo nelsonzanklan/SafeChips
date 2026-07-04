@@ -1,0 +1,476 @@
+.media-panel strong {
+  display: block;
+  max-width: 520px;
+  font-size: 24px;
+  line-height: 1.22;
+}
+
+.signal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.signal-metric {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  background: #fafafa;
+}
+
+.signal-metric strong {
+  display: block;
+  color: var(--heading);
+  font-size: 28px;
+}
+
+.signal-metric span {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.signal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.signal-pill {
+  min-height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 0 14px;
+  color: #344054;
+  background: #fff;
+  font-weight: 760;
+}
+
+.signal-pill:hover {
+  border-color: #9bded7;
+  background: var(--brand-soft);
+}
+
+.validation-proof {
+  border: 1px solid #c9efeb;
+  background: #f2fffc;
+}
+
+.validation-proof p,
+.report-box p {
+  margin: 0;
+  color: #475467;
+  line-height: 1.45;
+}
+
+.report-box {
+  border: 1px solid var(--line);
+}
+
+.report-box h3 {
+  margin: 0 0 8px;
+}
+
+.report-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.report-cols div {
+  display: grid;
+  gap: 8px;
+}
+
+.report-cols span {
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.comment-composer {
+  display: grid;
+  grid-template-columns: auto 140px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.comment-composer select,
+.comment-composer input,
+.discussion-composer textarea,
+.discussion-composer select,
+.chat-input input,
+.form-grid input,
+.form-grid textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  outline: 0;
+  color: var(--heading);
+  background: #fff;
+}
+
+.comment-composer select,
+.comment-composer input,
+.chat-input input {
+  height: 44px;
+  padding: 0 12px;
+}
+
+.comment-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+
+.comment-row strong,
+.comment-row small {
+  display: block;
+}
+
+.comment-row small,
+.comment-row p {
+  color: var(--muted);
+}
+
+.comment-row p {
+  margin: 5px 0 0;
+  line-height: 1.45;
+}
+
+.product-aside {
+  position: sticky;
+  top: 92px;
+  display: grid;
+  gap: 24px;
+}
+
+.rank-card {
+  display: grid;
+  gap: 8px;
+  padding: 28px;
+  background: #fafafa;
+}
+
+.rank-card h2 {
+  margin: 0 0 10px;
+  color: var(--heading);
+  font-size: 24px;
+}
+
+.rank-card strong {
+  color: var(--heading);
+  font-size: 44px;
+  line-height: 1;
+}
+
+.rank-card span {
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.upvote-button {
+  min-height: 60px;
+  border: 0;
+  border-radius: 30px;
+  color: #fff;
+  background: var(--brand);
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.upvote-button.is-active {
+  background: #111827;
+}
+
+.aside-actions,
+.company-card {
+  display: grid;
+  gap: 10px;
+}
+
+.aside-actions button {
+  min-height: 42px;
+  border: 0;
+  color: #475467;
+  background: transparent;
+  text-align: left;
+  font-weight: 780;
+}
+
+.aside-actions button:hover {
+  color: var(--heading);
+}
+
+.company-card {
+  border: 0;
+}
+
+.company-card h3 {
+  margin: 0;
+  color: var(--heading);
+  font-size: 22px;
+}
+
+.company-card p {
+  margin: 0;
+  color: #475467;
+  line-height: 1.45;
+}
+
+.creator-line {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.creator-line strong,
+.creator-line small {
+  display: block;
+}
+
+.creator-line small {
+  color: var(--muted);
+}
+
+.discussion-composer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 150px auto;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.discussion-composer textarea {
+  min-height: 90px;
+  padding: 14px;
+}
+
+.discussion-composer select {
+  height: 44px;
+  padding: 0 12px;
+}
+
+.discussion-post,
+.person-card {
+  display: grid;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.discussion-post {
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 10px 12px;
+}
+
+.person-card {
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  gap: 14px;
+  padding: 14px;
+}
+
+.discussion-post small,
+.person-card small,
+.person-card p {
+  color: var(--muted);
+}
+
+.discussion-post strong {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--heading);
+  line-height: 1.35;
+}
+
+.person-card h2 {
+  margin: 0;
+}
+
+.inbox-view {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  min-height: 640px;
+  overflow: hidden;
+}
+
+.conversation-list {
+  border-right: 1px solid var(--line);
+}
+
+.conversation-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 14px;
+  background: #fff;
+  text-align: left;
+}
+
+.conversation-card.is-active {
+  background: var(--brand-soft);
+}
+
+.conversation-card strong,
+.conversation-card small {
+  display: block;
+}
+
+.conversation-card small {
+  color: var(--muted);
+}
+
+.chat-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  border: 0;
+}
+
+.chat-card header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.message-list {
+  display: grid;
+  align-content: end;
+  gap: 10px;
+  padding: 18px;
+}
+
+.message {
+  max-width: 72%;
+}
+
+.message.mine {
+  justify-self: end;
+}
+
+.message p {
+  margin: 0;
+  border-radius: 16px;
+  padding: 12px 14px;
+  background: #f2f4f7;
+}
+
+.message.mine p {
+  color: #fff;
+  background: #111827;
+}
+
+.chat-input {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  padding: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.linkedin-profile {
+  overflow: hidden;
+}
+
+.profile-cover {
+  min-height: 150px;
+  background: linear-gradient(135deg, #111827 0%, #1f2937 62%, var(--brand) 100%);
+}
+
+.profile-body {
+  padding: 0 24px 28px;
+}
+
+.profile-avatar {
+  width: 94px;
+  height: 94px;
+  margin-top: -46px;
+  border: 5px solid #fff;
+  font-size: 24px;
+}
+
+.profile-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.profile-body h1 {
+  margin: 12px 0 4px;
+  color: var(--heading);
+}
+
+.profile-body p,
+.profile-body small {
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.profile-actions,
+.profile-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.profile-actions {
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.profile-stats {
+  margin-top: 18px;
+}
+
+.profile-stats span {
+  color: var(--muted);
+  font-weight: 720;
+}
+
+.profile-stats strong {
+  color: var(--heading);
+}
+
+.profile-grid {
+  margin-top: 18px;
+}
+
+.profile-grid .detail-card h2,
+.profile-grid .detail-card p {
+  margin: 0;
+}
+
+.profile-grid .detail-card p {
+  color: #475467;
+  line-height: 1.5;
+}
+
+.mini-feed .idea-card {
+  padding: 12px;
+}
+
+.mini-feed .idea-card-vote {
+  flex: 0 0 44px;
+  width: 44px;
+  min-height: 60px;
+}
+
+.mini-feed .idea-card-titles h2 {
+  font-size: 15px;
+}
+
+.mini-feed .idea-card-titles p {
+  font-size: 13px;
+  -webkit-line-clamp: 1;
+}

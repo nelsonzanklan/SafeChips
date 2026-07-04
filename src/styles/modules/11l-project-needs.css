@@ -1,0 +1,166 @@
+/* Besoin — mêmes classes layout que project-page, styles contenu spécifiques */
+
+.project-page--need .project-status-badge.is-need {
+  color: #0f766e;
+  background: #f0fdfa;
+}
+
+.project-page--need .brainstorm-canvas {
+  --brain-accent: #0d9488;
+}
+
+.need-challenge-stack,
+.need-solutions-stack {
+  display: grid;
+  gap: 16px;
+}
+
+.need-proposals-shell {
+  padding: 18px 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.need-proposals-head h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.need-proposals-head p {
+  margin: 4px 0 16px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.need-proposals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.need-proposal-card {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ececf0;
+  background: #fafafc;
+  animation: wishlist-rise 0.4s ease both;
+  animation-delay: var(--need-proposal-delay, 0ms);
+}
+
+.need-proposal-card header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: start;
+  margin-bottom: 10px;
+}
+
+.need-proposal-avatar {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ccfbf1;
+  font-size: 12px;
+  font-weight: 700;
+  color: #0f766e;
+}
+
+.need-proposal-card header strong {
+  display: block;
+  font-size: 14px;
+  color: var(--heading);
+}
+
+.need-proposal-card header span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.need-proposal-approach {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.need-proposal-pro,
+.need-proposal-con {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.need-proposal-pro {
+  color: #16a34a;
+}
+
+.need-proposal-con {
+  color: #b45309;
+}
+
+.need-proposals-empty {
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.need-proposal-form {
+  display: grid;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #ececf0;
+}
+
+.need-proposal-form h5 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.need-proposal-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.need-proposal-form input,
+.need-proposal-form textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.need-proposal-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.need-proposal-form-note {
+  margin: 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.similar-tools-shell--embedded .similar-tools-hero {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .need-proposal-form-row {
+    grid-template-columns: 1fr;
+  }
+}
